@@ -154,7 +154,8 @@ Key metrics and visualizations:
 
 **Dashboard Preview**
 
-![Executive Overview](screenshots/executive_overview.png)
+<img width="1375" height="776" alt="page1" src="https://github.com/user-attachments/assets/f77b30e8-2e3e-4d9c-95bc-76f4e126912f" />
+
 
 ### 2. Logistics & Delivery Performance
 
@@ -172,7 +173,8 @@ Key metrics and visualizations:
 
 **Dashboard Preview**
 
-![Logistics Performance](screenshots/logistics_performance.png)
+<img width="1376" height="777" alt="image" src="https://github.com/user-attachments/assets/06b9eab0-c3ff-47ed-b8fd-fa91622e8041" />
+
 
 ### 3. Seller & Customer Analytics
 
@@ -190,11 +192,8 @@ Key metrics and visualizations:
 
 **Dashboard Preview**
 
-![Seller and Customer Analytics](screenshots/seller_customer_analytics.png)
+<img width="1370" height="777" alt="image" src="https://github.com/user-attachments/assets/3e856312-dbd8-4f84-ac78-bf56c79fe873" />
 
-> **Note:** Replace the three screenshot paths above with your actual dashboard image files. Keep the images inside the `screenshots/` folder.
-
----
 
 ## 📈 Key Performance Indicators
 
