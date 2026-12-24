@@ -210,42 +210,6 @@ Key metrics and visualizations:
 
 *Delivery KPIs exclude undelivered orders and orders without the required delivery timestamps.*
 
----
-
-## 📁 Repository Structure
-
-```text
-SupplyChain360/
-│
-├── data/
-│   └── README.md
-│
-├── python/
-│   ├── data_cleaning.py
-│   └── exploratory_analysis.py
-│
-├── sql/
-│   ├── data_analysis.sql
-│   └── kpi_queries.sql
-│
-├── powerbi/
-│   ├── SupplyChain360.pbix
-│   └── README.md
-│
-├── screenshots/
-│   ├── executive_overview.png
-│   ├── logistics_performance.png
-│   └── seller_customer_analytics.png
-│
-├── reports/
-│   └── SupplyChain360_Report.pdf
-│
-└── README.md
-```
-
-*The structure above is the recommended organization. Keep only files and folders that actually exist in your repository.*
-
----
 
 ## 🚀 How to Run the Project
 
